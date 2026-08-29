@@ -1,0 +1,19 @@
+[project]
+name = "e-comerce"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "django>=6.1",
+    "django-environ>=0.14.0",
+    "dotenv>=0.9.9",
+    "pillow>=12.3.0",
+    "psycopg[binary]>=3.3.4",
+]
+
+[dependency-groups]
+dev = [
+    "django-debug-toolbar>=7.1.1",
+    "ruff>=0.16.5",
+]
